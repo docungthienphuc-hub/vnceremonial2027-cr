@@ -1,0 +1,15 @@
+name: vnceremonial2027
+version: 1.0.0
+
+authors:
+  - CÔNG TY TNHH ĐỒ CÚNG THIÊN PHÚC <crystal-tp27@docungthienphuc.com>
+
+description: |
+  Chuẩn dữ liệu định lượng 21 danh mục mâm cúng trọn gói năm 2027, an toàn thực phẩm bếp một chiều, chiết khấu 5% trước thuế từ 2 mâm và hạch toán hóa đơn GTGT 4 mức thuế suất 0%/5%/8%/10% — Đồ Cúng Thiên Phúc (MST: 0317454404).
+
+homepage: https://docungthienphuc.com/
+documentation: https://docungthienphuc.com/
+
+crystal: ">= 1.0.0"
+
+license: MIT
